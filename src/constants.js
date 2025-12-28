@@ -53,6 +53,10 @@ import webverLogo from './assets/work_logo/web_dig.png';
 import cmLogo from './assets/work_logo/cm.png';
 import imagesearchLogo from './assets/work_logo/image_search.png';
 import removebgLogo from './assets/work_logo/remove_bg.png';
+import pokedex from './assets/work_logo/pokedex.png';
+import doctor from './assets/work_logo/doctor.png';
+import tictactoe from './assets/work_logo/tictactoe.png';
+import todo from './assets/work_logo/todo.png';
 
 
 export const SkillsInfo = [
@@ -193,31 +197,39 @@ export const SkillsInfo = [
       id: 0,
       title: "Online Appointment Booking",
       description:
-        "",
-      image: "",
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API",""],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
+        "A full-stack MERN web application designed to simplify the process of booking and managing doctor appointments. Users can register and log in securely, search doctors by specialization, book appointments, and view their appointment history. Doctors can manage availability and appointments, while admins oversee users and doctors. The application features RESTful APIs, JWT-based authentication, role-based access control, and a responsive UI.",
+      image: doctor,
+      tags: ["HTML", "CSS", "JavaScript", "React JS", "API","Tailwind css", "mongoDb", "Express js", "Node js"],
+      github: "https://github.com/akashkumar66/Doctor_appointment",
+      webapp: "",
     },
     {
       id: 1,
-      title: "CS Prep",
-      description:
-        "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
-      image: csprepLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPrep",
-      webapp: "https://csprep.netlify.app/",
+      title: "Tic Tac Toa",
+      description:"A simple and interactive Tic Tac Toe game developed using React. The application uses React state and component-based architecture to manage game logic, track player turns, and determine the winner or draw conditions. It features a responsive UI, real-time updates, and a clean user experience, demonstrating strong fundamentals of React, state management, and event handling.",
+      image: tictactoe,
+      tags: ["React JS","Tailwind","HTML", "CSS", "JavaScript"],
+      github: "https://github.com/akashkumar66/Tic_tac_toe",
+      webapp: "",
     },
     {
       id: 2,
-      title: "Movie Recommendation App",
+      title: "Pokedex",
       description:
-        "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
-      image: movierecLogo,
-      tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/Movie-Recommendation-App",
-      webapp: "https://movie-recommendation-app-jet.vercel.app/",
+        "A React-based Pokédex application that fetches and displays Pokémon data using a public API. Users can browse Pokémon, view detailed information such as abilities, types, and stats, and search Pokémon by name. The project demonstrates API integration, asynchronous data handling, React hooks, and dynamic UI rendering.",
+      image: pokedex,
+      tags: ["React JS", "API", "HTML", "CSS", "JavaScript","Tailwind", "Redux"],
+      github: "https://github.com/akashkumar66/Pokedex",
+      webapp: "",
+    },
+     {
+      id: 3,
+      title: "Todo List",
+      description:"A simple and efficient Todo List application built using React. Users can add, edit, delete, and mark tasks as completed. The app uses React state and component-based design to manage tasks in real time, focusing on clean UI, reusability, and effective state management.",
+      image: todo,
+      tags: ["React JS", "HTML", "CSS", "JavaScript","Tailwind"],
+      github: "https://github.com/akashkumar66/Pokedex",
+      webapp: "",
     },
     
   ];  
