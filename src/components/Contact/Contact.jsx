@@ -69,7 +69,7 @@ const Contact = () => {
           Connect With Me <span className="ml-1">🚀</span>
         </h3>
 
-        <form ref={form} onSubmit={sendEmail} className="mt-4 flex flex-col space-y-4">
+        <form ref={form} onSubmit={""} className="mt-4 flex flex-col space-y-4">
           <input
             type="email"
             name="user_email"
